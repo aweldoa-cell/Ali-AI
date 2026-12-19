@@ -15,7 +15,14 @@ jobs:
         with:
           python-version: "3.11"
 
+      - name: Install requirements      - name: Check project files
+        run: |
+          pwd
+          ls -la
+          find . -maxdepth 3 -type f
+
       - name: Install requirements
+        run: pip install -r requirements.txt
         run: pip install -r requirements.txt
 
       - name: Start bot
